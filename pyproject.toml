@@ -1,0 +1,13 @@
+[project]
+name = "project-breath"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ble>=0",
+    "bleak>=2.1.1",
+    "numpy>=2.4.2",
+    "rumps>=0.4.0",
+    "scipy>=1.17.0",
+]
